@@ -1,5 +1,3 @@
-Home(https://github.com/DeekshithSN/CICD_Java_gradle_application/wiki/Home/_history)
-
 [Integrating Sonarqube with Jenkins](https://github.com/sufiyan-sayyed/CICD_Java_gradle_application/wiki/Integrating-Sonarqube-with-Jenkins)
 
 [Creating Docker hosted repository in Nexus and pushing the docker image through Jenkins](https://github.com/sufiyan-sayyed/CICD_Java_gradle_application/wiki/Creating-Docker-hosted-repository-in-Nexus-and-pushing-the-docker-image-through-Jenkins)
